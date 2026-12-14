@@ -1,0 +1,2 @@
+error_code,error_no,error_type,form_name,packet,var_name,check_type,test_name,short_desc,full_desc,test_logic,comp_forms,comp_vars,do_in_redcap,in_prev_versions,questions
+a4a-ivp-p-1001,1001,Error,a4a,I,FRMDATEA4A,Plausibility,FRMDATEA4A conforms,FRMDATEA4A must be after form was released and not in the future,Q0a. FRMDATEA4A must not be from before form was released or from the future,IF FRMDATEA4A before (01/01/2025) or after current date,,,,,
