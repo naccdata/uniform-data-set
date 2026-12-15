@@ -140,3 +140,6 @@ dmypy.json
 
 # Test Files
 TEST*/
+
+# analysis reports
+.reports
