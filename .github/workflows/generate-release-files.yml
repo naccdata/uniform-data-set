@@ -26,6 +26,16 @@ jobs:
       - name: Checkout source code
         uses: actions/checkout@v6
 
+      # Pin the Python version; do not inherit the runner image's default,
+      # which drifts and has broken the pandas install before. Keep in sync
+      # with .devcontainer/devcontainer.json.
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: tools/csv_tools/requirements.txt
+
       - name: Set up
         run: |
           # install dependencies
